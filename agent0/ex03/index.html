@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Turnip‑Twisted Cinnamon Rolls: How a Forgotten Jar Sparked Amman’s Sweet‑Sour Sensation</p>
+            <br>
+            <p>When a retired baker in Jabal Amman knocked a jar of pickled turnips into his cinnamon‑roll dough, he could have tossed the batch and called it a day. Instead, he rolled the accidental mixture into the oven, offered the resulting purple pastries to his neighbors, and watched them vanish in less than twenty minutes.</p>
+            <br>
+            <p>The baker, 68‑year‑old Mahmoud Al‑Saadi, was preparing his usual winter batch of cinnamon rolls on Tuesday afternoon, when a stray cat perched on his windowsill distracted him long enough for the jar to tumble. The turnips, still briny and bright violet, splashed into the dough, staining it with an unexpected hue. Rather than discard the mishap, Mahmoud shrugged, dusted the dough with sugar and cinnamon, and baked the rolls as a “limited‑edition winter experiment.”</p>
+            <br>
+            <p>Word spread quickly through the narrow lanes of Al‑Saadi’s neighborhood. Neighbors gathered on his modest balcony, tasting the first warm bites, and were surprised by the complex dance of sweet caramel, fragrant spice, and a tangy, almost fermented bite that lingered on the palate. The juxtaposition of the familiar cinnamon aroma with the sour crunch of pickled turnips sparked a buzz that turned Mahmoud’s kitchen into an impromptu pop‑up. Within twenty minutes the tray was empty, and three local cafés—Café Joud, The Olive Branch, and Saffron & Sugar—called to request the recipe, promising to feature the “turnip twist” on their menus.</p>
+            <br>
+            <p>Now, buoyed by the unexpected acclaim, Mahmoud is contemplating a weekend pop‑up he whimsically calls “The Turnip Mistake.” He envisions a modest stall in the Al‑Wehda market, where he will serve a rotating lineup of sweet‑savory hybrids—turnip‑infused baklava, beet‑and‑cardamom scones, and, of course, his now‑legendary cinnamon rolls. The idea has already attracted the interest of food‑bloggers and a curious crowd eager to taste the next serendipitous creation.</p>
+            <br>
+            <p>“Who would have thought a stray cat could inspire a new flavor of winter?” Mahmoud laughed, wiping flour from his hands. “If a jar of turnips can turn a simple roll into a town talk, maybe the kitchen is the best place for happy accidents.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>The Accidental Turnip Roll Phenomenon: Amman’s Latest Culinary Crisis</p>
+            <br>
+            <p>A retired baker in Amman unintentionally introduced pickled turnips into a batch of cinnamon roll dough last Tuesday, a mishap that was apparently caused by a stray cat occupying his windowsill. The baker, displaying an admirable commitment to waste avoidance, proceeded to bake the resulting confection and offered it to his neighbors under the banner of a “limited‑edition winter experiment.”</p>
+            <br>
+            <p>The pastries, now described by locals as sweet‑and‑sour purple rolls, vanished from the baker’s modest supply in under twenty minutes. No one reported any immediate health concerns, though several customers were noted to be momentarily confused by the unexpected tang. The rapid depletion of the product has prompted three nearby cafés to contact the baker for the recipe, presumably to replicate the incident on a larger scale.</p>
+            <br>
+            <p>In response to the sudden demand, the baker has announced plans to open a tiny weekend pop‑up named “The Turnip Mistake.” The venue is expected to occupy a space no larger than a broom cupboard and will operate on a schedule dictated by the availability of stray cats and the baker’s own retirement calendar.</p>
+            <br>
+            <p>When asked for comment, the baker remarked, “If you can’t turn a mistake into a marketable product, you’re doing it wrong,” a sentiment that appears to have resonated with both his neighbors and the cafés eager to capitalize on the novelty.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
